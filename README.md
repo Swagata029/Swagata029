@@ -33,29 +33,25 @@ Welcome to my GitHub! I build full-stack web projects, explore APIs, and enjoy s
 
 ### 🔹 **Live-Polling-System**
 A real-time web application where users can create and vote in live polls.  
-_Technologies: NestJS, WebSockets, Backend APIs, HTML, CSS, JS_
+_Technologies: NestJS, WebSockets, Backend APIs, HTML, CSS, JavaScript_
 
 ### 🔹 **GuessIt**
 A fun interactive guessing game powered by a custom NestJS API.  
-_Technologies: HTML, CSS, JS_
+_Technologies: HTML, CSS, JavaScript_
 
 ### 🔹 **Conference Hall Booking System**
 Database-driven system to manage hall bookings efficiently.
+_Technologies: HTML, CSS, PHP, SQL_
 
 ### 🔹 **Riddle-API**
 Simple REST API that serves random riddles for games and quizzes.
+_Technologies: NestJS_
 
 ### 🔹 **To-Do List**
 Responsive UI for managing daily tasks beautifully.
+_Technologies: HTML, CSS, JavaScript_
 
 > More projects can be found in my repos section!
-
----
-
-## 📈 GitHub Stats
-
-![Swagata's GitHub stats](https://github-readme-stats.vercel.app/api?username=Swagata029&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Swagata029&layout=compact&theme=tokyonight)
 
 ---
 
