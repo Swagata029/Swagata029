@@ -41,7 +41,7 @@ _Technologies: HTML, CSS, JavaScript_
 
 ### 🔹 **Conference Hall Booking System**
 Database-driven system to manage hall bookings efficiently.
-_Technologies: HTML, CSS, PHP, SQL_
+_Technologies: HTML, CSS, PHP, JavaScript, MySQL_
 
 ### 🔹 **Riddle-API**
 Simple REST API that serves random riddles for games and quizzes.
