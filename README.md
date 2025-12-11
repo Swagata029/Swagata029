@@ -40,7 +40,7 @@ A fun interactive guessing game powered by a custom NestJS API.
 _Technologies: HTML, CSS, JavaScript_
 
 ### 🔹 **Conference Hall Booking System**
-Database-driven system to manage hall bookings efficiently. 
+Database-driven system to manage hall bookings efficiently.   
 _Technologies: HTML, CSS, PHP, JavaScript, MySQL_
 
 ### 🔹 **Riddle-API**
