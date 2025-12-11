@@ -40,15 +40,15 @@ A fun interactive guessing game powered by a custom NestJS API.
 _Technologies: HTML, CSS, JavaScript_
 
 ### 🔹 **Conference Hall Booking System**
-Database-driven system to manage hall bookings efficiently.
+Database-driven system to manage hall bookings efficiently. 
 _Technologies: HTML, CSS, PHP, JavaScript, MySQL_
 
 ### 🔹 **Riddle-API**
-Simple REST API that serves random riddles for games and quizzes.
+Simple REST API that serves random riddles for games and quizzes.   
 _Technologies: NestJS_
 
 ### 🔹 **To-Do List**
-Responsive UI for managing daily tasks beautifully.
+Responsive UI for managing daily tasks beautifully. 
 _Technologies: HTML, CSS, JavaScript_
 
 > More projects can be found in my repos section!
