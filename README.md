@@ -48,7 +48,7 @@ Simple REST API that serves random riddles for games and quizzes.
 _Technologies: NestJS_
 
 ### 🔹 **To-Do List**
-Responsive UI for managing daily tasks beautifully. 
+Responsive UI for managing daily tasks beautifully.    
 _Technologies: HTML, CSS, JavaScript_
 
 > More projects can be found in my repos section!
